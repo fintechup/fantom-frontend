@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="174.506" height="53.389" viewBox="0 0 174.506 53.389">
+  <defs>
+    <linearGradient id="linear-gradient" x1="1.78" y1="3.493" x2="0.364" y2="0.5" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#c7a166" stop-opacity="0"/>
+      <stop offset="1" stop-color="#ffcf8f"/>
+    </linearGradient>
+  </defs>
+  <g id="FHM_logo_no_stroke" data-name="FHM logo no stroke" transform="translate(0 0)">
+    <path id="Path_2253" data-name="Path 2253" d="M52.062-92.824V-106.4H8.664v53.389h18V-70.1H48.935V-83.671H26.664v-9.152ZM92.409-106.4v18.915H75.782V-106.4h-18v53.389h18V-72.689H92.409v19.678h18V-106.4ZM183.17-53.011l-.153-53.389h-14.8L151.289-77.951,133.9-106.4H119.1v53.389h16.4V-76.5l11.593,18.686h7.932L166.62-77.341l.153,24.33Z" transform="translate(-8.664 106.4)" fill="url(#linear-gradient)"/>
+  </g>
+</svg>
